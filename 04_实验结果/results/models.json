@@ -1,0 +1,97 @@
+{
+  "v5s": {
+    "source": "https://huggingface.co/smidm/yolov5-visdrone/resolve/ba4213fd64779599a32d96255ce82cc0af4edba7/yolov5s-visdrone.pt",
+    "sha256": "3d335617752640f906799ccc01085a14082f523b3d3b10a3dede9fe5823dc436",
+    "size": 57123975,
+    "card": "https://huggingface.co/smidm/yolov5-visdrone",
+    "file": "人车横评\\weights\\v5s.pt"
+  },
+  "v8s": {
+    "source": "https://huggingface.co/dronefreak/visdrone-yolov8s/resolve/3a7f1b717b1c0ed376ab6b82edd26a7dcd450189/best.pt",
+    "sha256": "29dae68ac5028cedac1f396333ac89cd9c74232691155243d70d9a1c16cdb24e",
+    "size": 22596074,
+    "card": "https://huggingface.co/dronefreak/visdrone-yolov8s",
+    "file": "人车横评\\weights\\v8s.pt"
+  },
+  "v26l": {
+    "source": "https://huggingface.co/dronefreak/visdrone-yolo26l/resolve/840f68d63eee9424e9d99935dcb7ab5e4562066c/best.pt",
+    "sha256": "0a8be5595dd955433c3d72a8fd951eadc886052a2034c18c0171827a2e5cf4f2",
+    "size": 53003365,
+    "card": "https://huggingface.co/dronefreak/visdrone-yolo26l",
+    "file": "人车横评\\weights\\v26l.pt"
+  },
+  "rt4": {
+    "source": "https://huggingface.co/dronefreak/visdrone-rtdetrv4-s/resolve/b8a20b3fb1486daa6b86d3d1a2e8b30152811573/model.safetensors",
+    "sha256": "591a06cc2aaab4287d9affc0fabdca4f9ce675954de7ff23a93e76553a127161",
+    "size": 42247816,
+    "card": "https://huggingface.co/dronefreak/visdrone-rtdetrv4-s",
+    "file": "人车横评\\weights\\rt4.safetensors"
+  },
+  "fr50": {
+    "source": "https://paddledet.bj.bcebos.com/models/faster_rcnn_r50_fpn_1x_visdrone.pdparams",
+    "sha256": "a9ba147b29daacb35fda5942c0f56885dc0635bcf5b5e1bbdf0fa114282d5e83",
+    "size": 165799477,
+    "card": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/sniper/README.md",
+    "file": "人车横评\\weights\\pp.pdparams"
+  },
+  "rtdetr-l": {
+    "source": "https://github.com/ultralytics/assets/releases/download/v8.3.0/rtdetr-l.pt",
+    "sha256": "6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f",
+    "size": 66511432,
+    "card": "https://github.com/ultralytics/assets/releases/download/v8.3.0/rtdetr-l.pt",
+    "file": "人车横评\\weights\\rtdetr-l.pt"
+  },
+  "v11m": {
+    "sha256": "d29ca86813dbaf7bd1d9d0c1387ce39cc50840635de2696bc4f25dc77ca3769d",
+    "source": "https://huggingface.co/dronefreak/visdrone-yolo11m/tree/21539fa743cbbb3158f5ac4c38c96a00da7ff1d2",
+    "file": ".work\\opt\\visdrone-yolo11m.pt"
+  },
+  "凌瞰V9/demo/trial.pt": {
+    "file": "凌瞰V9/demo/trial.pt",
+    "sha256": "00c5295fad79897cae28c159b86e6096261ac14e1b508b7813c9d9b3da8afe71"
+  },
+  "凌瞰V9/demo/trial.engine": {
+    "file": "凌瞰V9/demo/trial.engine",
+    "sha256": "e294613fc80278668a3af1358d465850ae95a41407b3193acc65c413f970b2a8"
+  },
+  "凌瞰V9/demo/v5.pt": {
+    "file": "凌瞰V9/demo/v5.pt",
+    "sha256": "2e9dd4e7e5426ff33ef84683c36df9c6cde9bc5073678a652ffb0a38961442e9"
+  },
+  "凌瞰V9/demo/v5.engine": {
+    "file": "凌瞰V9/demo/v5.engine",
+    "sha256": "2452064afef529f6665b72378142cacf1277746db0145162b2cb0f934b20f5ad"
+  },
+  "凌瞰V11/dual.npz": {
+    "file": "凌瞰V11/dual.npz",
+    "sha256": "ad70495faf2148d8bfd61464ff265279742763e80e4753bf14f936ac71784d3f"
+  },
+  "凌瞰V11/student.npz": {
+    "file": "凌瞰V11/student.npz",
+    "sha256": "dd258a88ae62781d2405313500812b5c68ed7e1f0b7f43607fae76e0b43e184a"
+  },
+  "凌瞰V11/sparse.dll": {
+    "file": "凌瞰V11/sparse.dll",
+    "sha256": "9fe5fb72b132cbfa5b646abc1b46b6c0dd0d43e44796dd32203ea8098ed8ef51"
+  },
+  "凌瞰V11/system11.py": {
+    "file": "凌瞰V11/system11.py",
+    "sha256": "9099f4b81f704fa3ffb88a25509f3ecb002715adcc1f7ee4de69a494d1955121"
+  },
+  "凌瞰V14/metrics14.py": {
+    "file": "凌瞰V14/metrics14.py",
+    "sha256": "0466bf3d31950e3c44290d10726c95bc9d404ec8c33f9bd2dd47122bb3c40128"
+  },
+  "凌瞰V9/demo/pipeline.py": {
+    "file": "凌瞰V9/demo/pipeline.py",
+    "sha256": "11231e943f9bdc7e7cd88e4d341dd1615530685dbfa2e7609bb2304176626ab2"
+  },
+  "凌瞰V9/demo/system7.py": {
+    "file": "凌瞰V9/demo/system7.py",
+    "sha256": "018a8ff27cc534f008a08debdae7369e8409280439f0a7faf64adcd0c6381bc4"
+  },
+  "凌瞰V9/demo/prepare.py": {
+    "file": "凌瞰V9/demo/prepare.py",
+    "sha256": "1c0e1c8789bf54108149649b8634e8eb79ca37694ab42312cbbba594a4e3c788"
+  }
+}

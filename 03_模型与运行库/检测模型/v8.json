@@ -1,0 +1,23 @@
+{
+  "name": "blend_1_1_residual",
+  "gain": 1,
+  "rich": true,
+  "coord": "residual",
+  "alpha": 0.5,
+  "folds": 4,
+  "ids": [
+    0,
+    3
+  ],
+  "people": 225497,
+  "positive": 25600,
+  "reg_train": 45874,
+  "width": 66,
+  "hashes": {
+    "person8.txt": "92e0e911224338e78738143b238444a1b380d481a22768943279dc37948abb48",
+    "edge0.txt": "420e929950fe1a86b818b0e3333dc5163efe538f8d2be83b948f1ff9ca1b4ac7",
+    "edge1.txt": "bd624bfc9d966abb40748b916dfdd0e55f41112c96e52d8fd1061489c61b5b25",
+    "edge2.txt": "96a0f794100a2357cc46befaaf7a22aa1e97fbf836fc84c94e56ce2753ba2574",
+    "edge3.txt": "4210f383781a75071bb7d5d4c04d85a2358cea6e5c1b89c6afae36e8092ccd30"
+  }
+}

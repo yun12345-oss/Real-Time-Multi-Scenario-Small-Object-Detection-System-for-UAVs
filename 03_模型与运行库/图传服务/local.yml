@@ -1,0 +1,12 @@
+logLevel: warn
+rtspAddress: 127.0.0.1:18554
+rtspTransports: [tcp]
+rtmp: false
+webrtc: false
+hls: false
+srt: false
+moq: false
+paths:
+  flight:
+    source: publisher
+    overridePublisher: false

@@ -1,0 +1,17 @@
+{
+  "sync_discarded": 101,
+  "frames": 184,
+  "interrupt_to_first_frame_s": [
+    4.699,
+    4.668,
+    4.683
+  ],
+  "transport_ms": {
+    "mean": 62.8,
+    "p50": 51.91,
+    "p95": 156.79,
+    "p99": 226.9
+  },
+  "recovered": 3,
+  "port_released": true
+}

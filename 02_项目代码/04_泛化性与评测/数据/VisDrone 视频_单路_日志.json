@@ -1,0 +1,35 @@
+{
+  "compiled": false,
+  "overlap": true,
+  "profile": "trt",
+  "temporal": false,
+  "rescued": 0,
+  "deblur": true,
+  "frames": 700,
+  "elapsed_s": 19.582887600001413,
+  "load_s": 0.3290430000051856,
+  "warmup_s": 0.6872204999963287,
+  "including_load_fps": 33.98198287889157,
+  "pipeline_fps": 35.745494448936604,
+  "size": [
+    1280,
+    1920
+  ],
+  "input_shapes": [
+    [
+      1280,
+      1920
+    ]
+  ],
+  "steady_fps": 35.80083063485696,
+  "conf": 0.35,
+  "mode": "student",
+  "views": 1,
+  "actions": {
+    "student": 700
+  },
+  "detect_p95_ms": 30.730570005835034,
+  "device": "cuda",
+  "graph": true,
+  "forward_ms_after_5": 22.233513237325568
+}

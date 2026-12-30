@@ -1,0 +1,54 @@
+{
+  "student": {
+    "native": {
+      "mAP": 0.7381630218248902,
+      "person": 0.5741121795588154,
+      "vehicle": 0.902213864090965,
+      "count": 246793,
+      "max_per_frame": 500,
+      "same_as_rerun": 115
+    },
+    "cutoff": {
+      "mAP": 0.7379602911339376,
+      "person": 0.5737521867312253,
+      "vehicle": 0.90216839553665,
+      "count": 229250,
+      "max_per_frame": 500,
+      "same_as_rerun": 1610
+    },
+    "common": {
+      "mAP": 0.7379602911339376,
+      "person": 0.5737521867312253,
+      "vehicle": 0.90216839553665,
+      "count": 229250,
+      "max_per_frame": 500,
+      "same_as_rerun": 1610
+    }
+  },
+  "dual": {
+    "native": {
+      "mAP": 0.7506589004328887,
+      "person": 0.5917974891472203,
+      "vehicle": 0.9095203117185571,
+      "count": 325270,
+      "max_per_frame": 746,
+      "same_as_rerun": 2
+    },
+    "cutoff": {
+      "mAP": 0.7501053296324252,
+      "person": 0.5909909913086514,
+      "vehicle": 0.909219667956199,
+      "count": 267576,
+      "max_per_frame": 736,
+      "same_as_rerun": 1537
+    },
+    "common": {
+      "mAP": 0.7497194299990928,
+      "person": 0.5904018818596797,
+      "vehicle": 0.909036978138506,
+      "count": 260320,
+      "max_per_frame": 500,
+      "same_as_rerun": 1610
+    }
+  }
+}

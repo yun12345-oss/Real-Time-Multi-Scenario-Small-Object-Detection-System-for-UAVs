@@ -1,0 +1,255 @@
+{
+  "dual": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 260320,
+    "map50": 0.7497194299990928,
+    "fps": 25.356951858938487,
+    "pipeline_fps": 18.378409779440315,
+    "blocks_ms": [
+      40.545,
+      39.676,
+      39.613,
+      39.217,
+      39.105,
+      38.925,
+      39.208,
+      39.2
+    ],
+    "hashes": {
+      "pred.npz": "4b53dabc6878a66573c4a197fd7cf39597467bab8557e5ad4261f64bb57d48fd",
+      "scores.json": "16a521e58fe52eb6c7b7be8cfec29ef2b7948a4099b512e236524a2a3d9f9cc6",
+      "timings.csv": "1576753b8c103c8e53aa19e5351c54b12e7b509d9367df515551309f9fd1e049"
+    }
+  },
+  "dual_pt": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 260398,
+    "map50": 0.7499177019767949,
+    "fps": 14.160489197145752,
+    "pipeline_fps": 11.863131890688566,
+    "blocks_ms": [
+      71.118,
+      70.582,
+      70.709,
+      70.453,
+      70.407,
+      70.427,
+      70.529,
+      70.724
+    ],
+    "hashes": {
+      "pred.npz": "f2c26d30417a0f207a9bd08fb5ef5eb091aa1faf2e269c6ea929cd32d3bfce1a",
+      "scores.json": "18b172c6d332deba4a8fd951ff4bf2f60b3171c66a3c36b96dd8807624eacb67",
+      "timings.csv": "88c4791baa84a5a056e70ccaa0ba2e3df0f0353219f35e10f58ae9d17def90b9"
+    }
+  },
+  "fr50": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 158652,
+    "map50": 0.5805033245779837,
+    "fps": 13.116556124243509,
+    "pipeline_fps": 12.386783700585696,
+    "blocks_ms": [
+      75.903,
+      76.159,
+      76.062,
+      76.24,
+      76.424,
+      77.02,
+      76.416,
+      75.694
+    ],
+    "hashes": {
+      "pred.npz": "b89067da8ca4663d779974b3aab6aa4177c37a74a5b7ad12572c2f3d77ba87e9",
+      "scores.json": "f61dbef421490c8bf6bdc9f7b1b2e450abc04837dedc306a78265a564ab286d2",
+      "timings.csv": "f88196645960fe035fdbc6f7f6cbf52609a4498b3caffd62ba44bb6314d889c4"
+    }
+  },
+  "rt4": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 239185,
+    "map50": 0.6064684522273109,
+    "fps": 25.437360054071622,
+    "pipeline_fps": 23.514318064009412,
+    "blocks_ms": [
+      44.371,
+      39.538,
+      38.578,
+      37.776,
+      38.813,
+      39.234,
+      38.101,
+      38.061
+    ],
+    "hashes": {
+      "pred.npz": "e6ade21e172d53079229f135cff0b4b69a868b3e9d97106d082500f27646906c",
+      "scores.json": "272bc7aa8eb7cf088df1c4b8e355ed8cad5405ca93a2d592586da7df8a99ee96",
+      "timings.csv": "81ab080f43390655181e602123a53d7bf4477f49a19a5b43d186a7cf58f021bf"
+    }
+  },
+  "rtdetr-l": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 278350,
+    "map50": 0.2977886416893673,
+    "fps": 13.99099246524971,
+    "pipeline_fps": 13.263737126175595,
+    "blocks_ms": [
+      68.202,
+      69.099,
+      73.678,
+      73.996,
+      73.647,
+      75.289,
+      69.36,
+      68.553
+    ],
+    "hashes": {
+      "pred.npz": "d1648e41ab63960ee97b4f62205ad33a48a909570e99560e946efe9c80aac866",
+      "scores.json": "2223282473bdb8b10ae210d9b86267f9ec1d11e07cfe246877f2866376923398",
+      "timings.csv": "b143661c5b20772202a416af134d26dde04777c344a4f7f5651ac296d76a55a9"
+    }
+  },
+  "student": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 229250,
+    "map50": 0.7379602911339376,
+    "fps": 47.78972038512895,
+    "pipeline_fps": 34.90750414426438,
+    "blocks_ms": [
+      22.734,
+      20.974,
+      21.178,
+      20.321,
+      20.457,
+      20.361,
+      20.256,
+      21.109
+    ],
+    "hashes": {
+      "pred.npz": "ae0ad8313046ba85987e5b3eb1138cc5af0fc1cb31a6907aee77e4a09ba6b027",
+      "scores.json": "bf403827637fe406d4ba2ed2572b4a0a90b8ff48ae0177c4517a2813e326f4d3",
+      "timings.csv": "d154f48247579453b5d16dc204a14daff6608bc31c55f68d712a4fd9cb698eba"
+    }
+  },
+  "student_pt": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 229285,
+    "map50": 0.7378706913416178,
+    "fps": 27.200662641695985,
+    "pipeline_fps": 22.43986027891467,
+    "blocks_ms": [
+      38.659,
+      36.99,
+      37.001,
+      36.266,
+      36.185,
+      35.989,
+      35.958,
+      37.052
+    ],
+    "hashes": {
+      "pred.npz": "f02bf0993c81f49f5e49988ac5caea8d40fc93ea974310b6bda103bcef93e28a",
+      "scores.json": "f75dd2cb9f6350349e387814149f31fd9dce6fcc84e695b7f83609fc064e8277",
+      "timings.csv": "9ae80e1d5645db91f298cc6f23800d3c3fb27c8c94f8e7ae8b6018e39589be18"
+    }
+  },
+  "v11m": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 169494,
+    "map50": 0.7064660505347644,
+    "fps": 31.26649562542593,
+    "pipeline_fps": 27.43911864596209,
+    "blocks_ms": [
+      31.917,
+      31.921,
+      31.935,
+      31.95,
+      32.031,
+      32.037,
+      32.043,
+      32.031
+    ],
+    "hashes": {
+      "pred.npz": "914ec59883e9940cbd8620c5937fcf130ed9b910adeeac79d82158c323889b52",
+      "scores.json": "6656c835c346a1b69b424d2a106b5ba63a01b4a0fe2f7e54e0f08e22be1d557a",
+      "timings.csv": "9c70844846031a4277fcc00acfc74aa3910efd9bafd69c359bf27ef872821e67"
+    }
+  },
+  "v26l": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 165424,
+    "map50": 0.6616916842731491,
+    "fps": 21.885663492143067,
+    "pipeline_fps": 20.26285430190418,
+    "blocks_ms": [
+      44.951,
+      46.143,
+      45.612,
+      45.731,
+      45.808,
+      45.66,
+      45.788,
+      45.845
+    ],
+    "hashes": {
+      "pred.npz": "5fc35363e77bb619574a0853c06f919fcc60f7bbeb673a2a5bd20248507de849",
+      "scores.json": "b033b0154a2a4902fa61c0cd4f7ccd096482bbd1136fe37b72a0ddb21a6edcfd",
+      "timings.csv": "c6779531d47b30aa6782ee7d971cadc3df6f01446f77c0467de4a16ac8946ab8"
+    }
+  },
+  "v5s": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 306249,
+    "map50": 0.6380173016752401,
+    "fps": 111.69146660281544,
+    "pipeline_fps": 71.62740835048773,
+    "blocks_ms": [
+      8.938,
+      8.951,
+      8.937,
+      8.953,
+      8.967,
+      8.958,
+      8.956,
+      8.966
+    ],
+    "hashes": {
+      "pred.npz": "a3a8f690d345d251774838da0f9c84da756fa40a7bc67d3eee97ce7cfcdee62c",
+      "scores.json": "cccfcb1b45e4836c13a23168eab4e9ece59e9a1420d518d49eb76afe0adfa106",
+      "timings.csv": "9d77ada42cad3096bb5e7fe19d4cc479ca09a2489c07219f8e389a31e6a21965"
+    }
+  },
+  "v8s": {
+    "verified": true,
+    "n": 1610,
+    "predictions": 203786,
+    "map50": 0.6881747412164508,
+    "fps": 77.37374962384743,
+    "pipeline_fps": 57.55725528497291,
+    "blocks_ms": [
+      12.914,
+      12.926,
+      12.924,
+      12.913,
+      12.921,
+      12.929,
+      12.946,
+      12.921
+    ],
+    "hashes": {
+      "pred.npz": "be5b183c93dc74ce4b1b78eaa3bc044b8f067456c80b44f6d363d7ffb8e72313",
+      "scores.json": "5387ed02d8ecdb63a62b4de22d1cf295f7964c2fb0c03b6ef63146768770c608",
+      "timings.csv": "cae7b42da905d0b5267abba798834c68a48d79bd613737c67893374292b4c993"
+    }
+  }
+}

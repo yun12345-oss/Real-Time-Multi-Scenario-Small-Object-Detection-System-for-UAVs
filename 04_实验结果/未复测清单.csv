@@ -1,0 +1,10 @@
+﻿模型,原因,资料
+DBNet、Swin-T（VisDrone 2021）,能核对竞赛成绩，未取得对应参赛方案的可复测权重。,https://openaccess.thecvf.com/content/ICCV2021W/VisDrone/papers/Cao_VisDrone-DET2021_The_Vision_Meets_Drone_Object_Detection_Challenge_Results_ICCVW_2021_paper.pdf
+TPH-YOLOv5,作者列出的两份 Google Drive 权重下载地址都返回 404，未取得备用网盘内的文件。,https://github.com/cv516Buaa/tph-yolov5
+ClusDet,未取得可复现完整聚类与检测流程的 VisDrone 权重。,https://arxiv.org/abs/1904.08008
+GLSAN,找到训练说明和骨干网络预训练文件，未取得全套已训练检测权重。,https://github.com/dengsutao/GLSAN
+HRDNet,查到论文，未取得对应的 VisDrone 检测权重。,https://arxiv.org/abs/2006.07607
+UFPMP-Det（含多尺度）,作者提供粗检测与 MP-Det 网盘链接，本次只取到提取码页面。,https://github.com/PuAnysh/UFPMP-Det
+YOLOv8s-P2,所讨论的研究针对小型人体，未取得能同时检出人、车的同版权重。,https://www.mdpi.com/1424-8220/26/23/7396
+YOLO26l-OBB,仓库未附训练后的旋转框权重。表中 YOLO26l 是另一份水平框模型。,https://github.com/sajan-sarker/drone-human-detection-and-counting-system
+RT-DETR-L（VisDrone）,未取得完整同版 VisDrone 权重。单列 COCO 迁移结果，另测 RT-DETRv4-S。,https://huggingface.co/dgural/rtdetr-l_VisDrone

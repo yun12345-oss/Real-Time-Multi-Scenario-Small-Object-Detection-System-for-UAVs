@@ -1,0 +1,17 @@
+{
+  "mean": {
+    "base": 0.8574356435882344,
+    "step500": 0.856596629156702,
+    "step1200": 0.8568023251732455,
+    "step2000": 0.8565313129903425
+  },
+  "eligible": [
+    "step1200"
+  ],
+  "selected": "step1200",
+  "recommend": false,
+  "hash": "00c5295fad79897cae28c159b86e6096261ac14e1b508b7813c9d9b3da8afe71",
+  "reference": "8f40276ae9a87c966228acfc4afb4487ac6a33914f070f02ec8dfd7816247ff7",
+  "detector": "2e9dd4e7e5426ff33ef84683c36df9c6cde9bc5073678a652ffb0a38961442e9",
+  "v8": "972a02e73b7723e7d4344f44bea7a1a59169d80bde9aea291f72afe257adf794"
+}

@@ -1,0 +1,57 @@
+{
+  "four": {
+    "ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "cfg": [
+      2,
+      0.5,
+      0.6,
+      1,
+      1
+    ],
+    "alpha": 0.5
+  },
+  "pair": {
+    "ids": [
+      0,
+      3
+    ],
+    "cfg": [
+      2,
+      0.6,
+      0.65,
+      1,
+      1
+    ],
+    "alpha": 0.5
+  },
+  "single": {
+    "ids": [
+      0
+    ],
+    "cfg": [
+      2,
+      0.65,
+      0.65,
+      1,
+      1
+    ],
+    "alpha": 0.5
+  },
+  "hashes": {
+    "flight.pt": "d29ca86813dbaf7bd1d9d0c1387ce39cc50840635de2696bc4f25dc77ca3769d",
+    "people.pt": "98c8211dd2a7459c5414e63b1b67e98532a8b69f356262e1ef8be0e5cff316dc",
+    "v5.pt": "2e9dd4e7e5426ff33ef84683c36df9c6cde9bc5073678a652ffb0a38961442e9",
+    "v6b_best.pt": "8f40276ae9a87c966228acfc4afb4487ac6a33914f070f02ec8dfd7816247ff7",
+    "four0.txt": "069190fe2fd2418f336b4c65ef3616de75e111f95f140ba504100310be324a88",
+    "four1.txt": "288a582a518e8c2b5ddc2c0cc2e0dd97c2dea4ba243f969e114886ed1c43f644",
+    "pair0.txt": "69e360acfb14a331f7e8ddbe7a629b4669a1b54d9ee2856dc321595f33779794",
+    "pair1.txt": "a57ad5bf97e58f6e1983f8bfb164a50a71c3fc3191afa2d7ce2b804990076db8",
+    "single0.txt": "01c718f07d16da64ea73c20d63de7d7f1b5682c5d850928990d9e0deb25a7d6f",
+    "single1.txt": "bdb433a6cf1a94d7b4ec8279ec8171497c539696e75d230c006a0e78e6355a5c"
+  }
+}

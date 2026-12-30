@@ -1,0 +1,24 @@
+{
+  "source_sha256": {
+    "tiny": "0ec0a31fcf45199beb5bd27fe453642129bbcac9e0c5aa3fdfe108a20dfb4d76",
+    "uav": "b4047f5b1fb50a82817037c7bbd1994f9cdf49ff32fd007901c2f72ec23f7926",
+    "annotations": "096c26dd4c7f2207a33e3a69b27e1581316cb15d5d3805d3ad6bccf24753a122"
+  },
+  "counts": {
+    "vid": 621,
+    "det": 6172,
+    "tiny": 800,
+    "uav": 407
+  },
+  "unique_bytes": 7999,
+  "checks": {
+    "val": {
+      "total": 548,
+      "exact_overlap": 0
+    },
+    "test-dev": {
+      "total": 1610,
+      "exact_overlap": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+numpy>=2.0,<2.5
+opencv-python==4.13.0.92
+pillow>=10
+psutil>=6
+imageio-ffmpeg>=0.5
+lightgbm==4.6.0
+scipy
+pyyaml
+tqdm
+requests
+matplotlib>=3.9
+onnx==1.17.0
+ultralytics==8.4.37

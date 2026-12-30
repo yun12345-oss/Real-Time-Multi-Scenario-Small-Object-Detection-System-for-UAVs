@@ -1,0 +1,8 @@
+{
+  "trt": "10.9.0.34",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "h": 1280,
+  "w": 1920,
+  "base": "2e9dd4e7e5426ff33ef84683c36df9c6cde9bc5073678a652ffb0a38961442e9",
+  "engine": "2452064afef529f6665b72378142cacf1277746db0145162b2cb0f934b20f5ad"
+}
